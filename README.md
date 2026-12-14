@@ -2,7 +2,7 @@
 
 **Web developer** from Layyah, Pakistan 🇵🇰 · BS Computer Science (KFUEIT) · Web developer at Fusion Tech
 
-I build responsive websites and web apps with HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, React and Node.js, and I design with Canva.
+I build responsive websites and web apps with HTML, CSS, JavaScript, Bootstrap and Tailwind CSS, and I design with Canva.
 
 ### 🛠️ Tech I use
 
@@ -11,9 +11,6 @@ I build responsive websites and web apps with HTML, CSS, JavaScript, Bootstrap, 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
@@ -22,8 +19,6 @@ I build responsive websites and web apps with HTML, CSS, JavaScript, Bootstrap, 
 | Project | Description |
 |---------|-------------|
 | [Portfolio](https://github.com/mamoonaehsan3-bit/portfolio) | My personal website with dark mode and project filters |
-| [React Recipe Finder](https://github.com/mamoonaehsan3-bit/react-recipe-finder) | React app with hooks, API search and favourites |
-| [Node.js Tasks API](https://github.com/mamoonaehsan3-bit/node-express-tasks-api) | Express REST API with validation and tests |
 | [Bootstrap IT Academy](https://github.com/mamoonaehsan3-bit/bootstrap-it-academy) | Bootstrap 5 site with carousel, modal and form validation |
 | [Tailwind Landing Page](https://github.com/mamoonaehsan3-bit/tailwind-landing-page) | Tailwind CSS SaaS page with dark mode and pricing switch |
 | [Tulips Jewellery Shop](https://github.com/mamoonaehsan3-bit/tulips-jewellery-shop) | Online store with cart and WhatsApp checkout |
