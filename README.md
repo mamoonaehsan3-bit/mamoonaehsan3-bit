@@ -25,7 +25,7 @@ I build responsive websites, web apps and templates with HTML, CSS and JavaScrip
 
 ### 📫 Contact
 
-- 💼 Open to freelance work on Upwork
+- 💼 Hire me on Upwork: [Mamoona E. – Web Developer & Canva Designer](https://www.upwork.com/freelancers/~017c877a1e4f47698b)
 - 📧 your-email@example.com
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=mamoonaehsan3-bit&show_icons=true&hide_border=true)
