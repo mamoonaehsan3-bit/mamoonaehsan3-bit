@@ -25,11 +25,11 @@ I build responsive websites and web apps with HTML, CSS, JavaScript, Bootstrap a
 | [Landing Page Templates](https://github.com/mamoonaehsan3-bit/landing-page-templates) | Restaurant, salon and agency templates |
 | [JavaScript Mini Apps](https://github.com/mamoonaehsan3-bit/javascript-mini-apps) | To-do, weather, quiz and expense tracker |
 | [Marketing Agency Website](https://github.com/mamoonaehsan3-bit/marketing-agency-website) | Agency site with pricing switch and FAQ |
-| [Urdu Kids Stories](https://github.com/mamoonaehsan3-bit/urdu-kids-stories) | RTL Urdu story video library for kids |
+| [Real Estate Listings](https://github.com/mamoonaehsan3-bit/real-estate-listings) | Property site with filters, saved list and installment calculator |
 
 ### 📫 Contact
 
 - 💼 Hire me on Upwork: [Mamoona E. – Web Developer & Canva Designer](https://www.upwork.com/freelancers/~017c877a1e4f47698b)
-- 📧 your-email@example.com
+- 📧 [mamoonaehsan3@gmail.com](mailto:mamoonaehsan3@gmail.com)
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=mamoonaehsan3-bit&show_icons=true&hide_border=true)
